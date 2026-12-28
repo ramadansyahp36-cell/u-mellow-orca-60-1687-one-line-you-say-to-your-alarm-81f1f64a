@@ -7,9 +7,11 @@ import hashlib
 import os
 import sys
 
+# Revised: nine minutes is the real snooze unit, and the conspiracy
+# against yesterday-me (who set the alarm) is the half-asleep twist.
 LINE = (
-    "Deal: you shut up now, tomorrow-me does the getting up for "
-    "both of us, and we never speak of this again."
+    "Deal: nine more minutes of silence, tomorrow-me gets up for "
+    "both of us, and neither of us tells yesterday-me what we did."
 )
 MAX_CHARS = 160
 
